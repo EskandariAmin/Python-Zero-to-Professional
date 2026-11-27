@@ -115,6 +115,8 @@ Hello, Python!
 
 **ادامه:** [جلسه ۴ — نصب و آماده‌سازی حرفه‌ای محیط توسعه](01-Programming-Foundations/Session-04-Development-Environment/README.md) (آماده مطالعه).
 
+**ادامه:** [جلسه ۵ — ساختار و اجرای برنامه](01-Programming-Foundations/Session-05-Python-Syntax/README.md) (آماده مطالعه).
+
 برای اجرای نمونه آغازین و بررسی محلی مخزن، [راهنمای مطالعه](COURSE-GUIDE.md) و [راهنمای مشارکت](CONTRIBUTING.md) را ببینید.
 
 **مجوز:** هنوز تعیین نشده است؛ [وضعیت مجوز](LICENSE-STATUS.md) را پیش از انتشار عمومی بررسی کنید.

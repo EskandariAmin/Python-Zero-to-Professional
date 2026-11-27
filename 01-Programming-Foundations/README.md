@@ -14,12 +14,12 @@
 | 02 | [مبانی علوم کامپیوتر](Session-02-Computer-Science-Basics/README.md) | CPU، RAM، Storage، سیستم‌عامل، بیت و بایت، مبناهای عددی، Unicode و Encoding | تبدیل مبنا و نمایش داده |
 | 03 | [تفکر الگوریتمی](Session-03-Algorithmic-Thinking/README.md) | Algorithm، Pseudocode، Flowchart، Computational Thinking، تجزیه مسئله و آزمون دستی | طراحی الگوریتم محاسبه نمره |
 | 04 | [نصب و آماده‌سازی محیط](Session-04-Development-Environment/README.md) | Python، VS Code، Terminal، PATH، REPL، Jupyter، venv، pip، uv، Debugger، Ruff، Git و انتخاب Interpreter | اجرای اسکریپت در محیط مجزا |
-| 05 | ساختار و اجرای برنامه | Syntax، Indentation، Comments، Statements، Expressions، Compiler، Interpreter، Bytecode | پیش‌بینی خروجی و رفع SyntaxError |
+| 05 | [ساختار و اجرای برنامه](Session-05-Python-Syntax/README.md) | Syntax، Semantics، Tokenization، Keywords، Literals، Indentation، Comments، Docstrings، Statements، Expressions، AST، Compiler، Bytecode، dis، pycache و خطاها | تحلیل ایستای کد و رفع SyntaxError |
 | 06 | متغیرها و مدل داده | Assignment، Object، Identity، Type، Value، Reference، Naming، Binding | کارت دانشجو و مبدل واحد |
 
 ## وضعیت انتشار
 
-جلسات ۰۱ تا ۰۴ آماده مطالعه هستند؛ جلسات ۰۵ تا ۰۶ برنامه‌ریزی‌شده‌اند.
+جلسات ۰۱ تا ۰۵ آماده مطالعه هستند؛ جلسه ۰۶ برنامه‌ریزی‌شده است.
 
 ## معیار پایان ماژول
 

@@ -2,7 +2,7 @@
 
 [بازگشت به صفحه اصلی](README.md)
 
-> وضعیت: جلسات ۰۱ تا ۰۴ آماده مطالعه؛ جلسات ۰۵ تا ۶۰ برنامه‌ریزی‌شده؛ این فایل جایگزین جزوه جلسات نیست. زمان ۳ ساعت برای هر جلسه، مبنای برنامه‌ریزی آموزش و کار عملی است؛ تمرین مستقل و پروژه‌های نهایی زمان بیشتری نیاز دارند.
+> وضعیت: جلسات ۰۱ تا ۰۵ آماده مطالعه؛ جلسات ۰۶ تا ۶۰ برنامه‌ریزی‌شده؛ این فایل جایگزین جزوه جلسات نیست. زمان ۳ ساعت برای هر جلسه، مبنای برنامه‌ریزی آموزش و کار عملی است؛ تمرین مستقل و پروژه‌های نهایی زمان بیشتری نیاز دارند.
 
 پیش‌نیاز شروع: کاربری پایه کامپیوتر. هر ماژول بر ماژول‌های قبل تکیه دارد. در جلسه ۱ تا ۳ مثال‌ها با اجرای اختیاری یا پیش‌بینی خروجی ارائه می‌شوند؛ نصب رسمی در جلسه ۴ است. Git و تست سبک از نخستین پروژه‌ها به‌صورت تدریجی معرفی می‌شوند و در ماژول ۹ به‌طور عمیق بررسی خواهند شد.
 
@@ -18,7 +18,7 @@
 | 02 | [مبانی علوم کامپیوتر](01-Programming-Foundations/Session-02-Computer-Science-Basics/README.md) | CPU، RAM، Storage، سیستم‌عامل، بیت و بایت، مبناهای عددی، Unicode و Encoding | تبدیل مبنا و نمایش داده |
 | 03 | [تفکر الگوریتمی](01-Programming-Foundations/Session-03-Algorithmic-Thinking/README.md) | Algorithm، Pseudocode، Flowchart، Computational Thinking، تجزیه مسئله و آزمون دستی | طراحی الگوریتم محاسبه نمره |
 | 04 | [نصب و آماده‌سازی محیط](01-Programming-Foundations/Session-04-Development-Environment/README.md) | Python، VS Code، Terminal، PATH، REPL، Jupyter، venv، pip، uv، Debugger، Ruff، Git و انتخاب Interpreter | اجرای اسکریپت در محیط مجزا |
-| 05 | ساختار و اجرای برنامه | Syntax، Indentation، Comments، Statements، Expressions، Compiler، Interpreter، Bytecode | پیش‌بینی خروجی و رفع SyntaxError |
+| 05 | [ساختار و اجرای برنامه](01-Programming-Foundations/Session-05-Python-Syntax/README.md) | Syntax، Semantics، Tokenization، Keywords، Literals، Indentation، Comments، Docstrings، Statements، Expressions، AST، Compiler، Bytecode، dis، pycache و خطاها | تحلیل ایستای کد و رفع SyntaxError |
 | 06 | متغیرها و مدل داده | Assignment، Object، Identity، Type، Value، Reference، Naming، Binding | کارت دانشجو و مبدل واحد |
 
 ## ماژول 2 — مبانی زبان پایتون

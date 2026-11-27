@@ -2,6 +2,21 @@
 
 [خانه](README.md)
 
+## 0.1.5 — 2026-11-27
+
+### Added
+
+- جلسه پنجم: Syntax، Semantics، Tokenization، Keywords، Identifiers، Literals، Statements، Expressions، Indentation، Docstrings، AST، Compiler، Bytecode، dis، pyc و نقطه ورود.
+- ۱۸ مثال، ۲۰ تمرین و پاسخ تشریحی، ۱۵ سؤال مصاحبه و پروژه Python Source Inspector با ۱۸ تست خودکار.
+
+### Changed
+
+- پیوند جلسه پنجم در README، سیلابس و صفحه ماژول.
+
+### Verified
+
+- اجرای ۱۸ مثال (مسیر t-string ویژه 3.14 اجرا نشده)، ۱۶ بلوک پاسخ و ۱۸ تست پروژه در CPython 3.13.5. رندر GitHub و اجرای Python 3.14 هنوز تأیید نشده‌اند.
+
 ## 0.1.4 — 2026-11-27
 
 ### Added
