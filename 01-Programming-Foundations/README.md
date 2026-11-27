@@ -11,7 +11,7 @@
 | جلسه | عنوان | سرفصل‌ها | فعالیت عملی |
 | --- | --- | --- | --- |
 | 01 | [تاریخچه و فلسفه پایتون](Session-01-Python-Introduction/README.md) | تاریخچه زبان‌ها، پیدایش Python، خانواده پیاده‌سازی‌ها، نسخه‌ها، Paradigm، Zen of Python، کاربردها و محدودیت‌ها | مقایسه سبک‌ها و تحلیل نمونه‌های ساده |
-| 02 | مبانی علوم کامپیوتر | CPU، RAM، Storage، سیستم‌عامل، بیت و بایت، مبناهای عددی، Unicode و Encoding | تبدیل مبنا و نمایش داده |
+| 02 | [مبانی علوم کامپیوتر](Session-02-Computer-Science-Basics/README.md) | CPU، RAM، Storage، سیستم‌عامل، بیت و بایت، مبناهای عددی، Unicode و Encoding | تبدیل مبنا و نمایش داده |
 | 03 | تفکر الگوریتمی | Algorithm، Pseudocode، Flowchart، Computational Thinking، تجزیه مسئله و آزمون دستی | طراحی الگوریتم محاسبه نمره |
 | 04 | نصب و آماده‌سازی محیط | Python، VS Code، Terminal، PATH، REPL، Jupyter، venv و انتخاب Interpreter | اجرای اسکریپت در محیط مجزا |
 | 05 | ساختار و اجرای برنامه | Syntax، Indentation، Comments، Statements، Expressions، Compiler، Interpreter، Bytecode | پیش‌بینی خروجی و رفع SyntaxError |
@@ -19,7 +19,7 @@
 
 ## وضعیت انتشار
 
-جلسه ۰۱ آماده مطالعه است؛ جلسات ۰۲ تا ۰۶ برنامه‌ریزی‌شده‌اند.
+جلسات ۰۱ و ۰۲ آماده مطالعه هستند؛ جلسات ۰۳ تا ۰۶ برنامه‌ریزی‌شده‌اند.
 
 ## معیار پایان ماژول
 

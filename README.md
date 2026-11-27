@@ -109,6 +109,8 @@ Hello, Python!
 
 **نقطه شروع دوره:** [ماژول ۱](01-Programming-Foundations/README.md)، [جلسه ۱ — مقدمه‌ای بر برنامه‌نویسی، تاریخچه و فلسفه طراحی پایتون](01-Programming-Foundations/Session-01-Python-Introduction/README.md) (آماده مطالعه).
 
+**ادامه:** [جلسه ۲ — مبانی علوم کامپیوتر و معماری کامپیوتر](01-Programming-Foundations/Session-02-Computer-Science-Basics/README.md) (آماده مطالعه).
+
 برای اجرای نمونه آغازین و بررسی محلی مخزن، [راهنمای مطالعه](COURSE-GUIDE.md) و [راهنمای مشارکت](CONTRIBUTING.md) را ببینید.
 
 **مجوز:** هنوز تعیین نشده است؛ [وضعیت مجوز](LICENSE-STATUS.md) را پیش از انتشار عمومی بررسی کنید.
