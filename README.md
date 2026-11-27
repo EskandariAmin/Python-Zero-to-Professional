@@ -117,6 +117,10 @@ Hello, Python!
 
 **ادامه:** [جلسه ۵ — ساختار و اجرای برنامه](01-Programming-Foundations/Session-05-Python-Syntax/README.md) (آماده مطالعه).
 
+**ادامه:** [جلسه ۶ — متغیرها و مدل داده پایتون](01-Programming-Foundations/Session-06-Variables-and-Objects/README.md) (آماده مطالعه).
+
+**آزمون:** [آزمون جامع پایان ماژول اول](01-Programming-Foundations/Module-01-Assessment/README.md) (آماده مطالعه).
+
 برای اجرای نمونه آغازین و بررسی محلی مخزن، [راهنمای مطالعه](COURSE-GUIDE.md) و [راهنمای مشارکت](CONTRIBUTING.md) را ببینید.
 
 **مجوز:** هنوز تعیین نشده است؛ [وضعیت مجوز](LICENSE-STATUS.md) را پیش از انتشار عمومی بررسی کنید.

@@ -2,6 +2,22 @@
 
 [خانه](README.md)
 
+## 0.1.6 — 2026-11-27
+
+### Added
+
+- جلسه ششم: نام، شیء، binding، identity، type، value، aliasing، mutability، copy، scope، GC، caching، interning و annotation.
+- ۲۰ مثال مستقل، ۲۰ تمرین و پاسخ، ۱۵ سؤال مصاحبه، پروژه Student Profile & Snapshot Lab و فعالیت ماشین‌حساب و مبدل واحد.
+- آزمون جامع ۱۰۰ امتیازی پایان ماژول اول با پاسخ‌نامه، Rubric، راه‌حل اجرایی و تست.
+
+### Changed
+
+- پیوند جلسه ششم و آزمون در README، سیلابس و صفحه ماژول؛ هر شش جلسه ماژول اول آماده مطالعه‌اند.
+
+### Verified
+
+- اجرای ۲۰ مثال، ۱۹ بلوک پاسخ، ۲۳ تست فعالیت‌های جلسه و ۷ تست راه‌حل آزمون روی CPython 3.13.5؛ شاخه deferred annotations در 3.14، رندر Mermaid در GitHub و CI راه دور تأیید نشده‌اند.
+
 ## 0.1.5 — 2026-11-27
 
 ### Added

@@ -15,15 +15,15 @@
 | 03 | [تفکر الگوریتمی](Session-03-Algorithmic-Thinking/README.md) | Algorithm، Pseudocode، Flowchart، Computational Thinking، تجزیه مسئله و آزمون دستی | طراحی الگوریتم محاسبه نمره |
 | 04 | [نصب و آماده‌سازی محیط](Session-04-Development-Environment/README.md) | Python، VS Code، Terminal، PATH، REPL، Jupyter، venv، pip، uv، Debugger، Ruff، Git و انتخاب Interpreter | اجرای اسکریپت در محیط مجزا |
 | 05 | [ساختار و اجرای برنامه](Session-05-Python-Syntax/README.md) | Syntax، Semantics، Tokenization، Keywords، Literals، Indentation، Comments، Docstrings، Statements، Expressions، AST، Compiler، Bytecode، dis، pycache و خطاها | تحلیل ایستای کد و رفع SyntaxError |
-| 06 | متغیرها و مدل داده | Assignment، Object، Identity، Type، Value، Reference، Naming، Binding | کارت دانشجو و مبدل واحد |
+| 06 | [متغیرها و مدل داده](Session-06-Variables-and-Objects/README.md) | Assignment، Binding، Identity، Type، Value، Aliasing، Mutability، Unpacking، Copy، Scope، GC، Interning و Type Annotations | پروفایل دانشجو و Snapshot، ماشین‌حساب و مبدل واحد |
 
 ## وضعیت انتشار
 
-جلسات ۰۱ تا ۰۵ آماده مطالعه هستند؛ جلسه ۰۶ برنامه‌ریزی‌شده است.
+تمام شش جلسه ماژول آماده مطالعه هستند. [آزمون جامع پایان ماژول](Module-01-Assessment/README.md) نیز منتشر شده است.
 
 ## معیار پایان ماژول
 
 - توضیح مفاهیم جدول با زبان خود.
 - اجرای مثال‌ها و حل تمرین‌های هر جلسه.
 - تکمیل پروژه‌های مرتبط در [فهرست پروژه‌ها](../PROJECTS.md).
-- انجام آزمون پایان ماژول پس از انتشار آن.
+- انجام [آزمون پایان ماژول](Module-01-Assessment/README.md) و مرور موارد نیازمند تقویت.
