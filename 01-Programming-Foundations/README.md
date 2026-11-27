@@ -12,14 +12,14 @@
 | --- | --- | --- | --- |
 | 01 | [تاریخچه و فلسفه پایتون](Session-01-Python-Introduction/README.md) | تاریخچه زبان‌ها، پیدایش Python، خانواده پیاده‌سازی‌ها، نسخه‌ها، Paradigm، Zen of Python، کاربردها و محدودیت‌ها | مقایسه سبک‌ها و تحلیل نمونه‌های ساده |
 | 02 | [مبانی علوم کامپیوتر](Session-02-Computer-Science-Basics/README.md) | CPU، RAM، Storage، سیستم‌عامل، بیت و بایت، مبناهای عددی، Unicode و Encoding | تبدیل مبنا و نمایش داده |
-| 03 | تفکر الگوریتمی | Algorithm، Pseudocode، Flowchart، Computational Thinking، تجزیه مسئله و آزمون دستی | طراحی الگوریتم محاسبه نمره |
+| 03 | [تفکر الگوریتمی](Session-03-Algorithmic-Thinking/README.md) | Algorithm، Pseudocode، Flowchart، Computational Thinking، تجزیه مسئله و آزمون دستی | طراحی الگوریتم محاسبه نمره |
 | 04 | نصب و آماده‌سازی محیط | Python، VS Code، Terminal، PATH، REPL، Jupyter، venv و انتخاب Interpreter | اجرای اسکریپت در محیط مجزا |
 | 05 | ساختار و اجرای برنامه | Syntax، Indentation، Comments، Statements، Expressions، Compiler، Interpreter، Bytecode | پیش‌بینی خروجی و رفع SyntaxError |
 | 06 | متغیرها و مدل داده | Assignment، Object، Identity، Type، Value، Reference، Naming، Binding | کارت دانشجو و مبدل واحد |
 
 ## وضعیت انتشار
 
-جلسات ۰۱ و ۰۲ آماده مطالعه هستند؛ جلسات ۰۳ تا ۰۶ برنامه‌ریزی‌شده‌اند.
+جلسات ۰۱ تا ۰۳ آماده مطالعه هستند؛ جلسات ۰۴ تا ۰۶ برنامه‌ریزی‌شده‌اند.
 
 ## معیار پایان ماژول
 

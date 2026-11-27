@@ -111,6 +111,8 @@ Hello, Python!
 
 **ادامه:** [جلسه ۲ — مبانی علوم کامپیوتر و معماری کامپیوتر](01-Programming-Foundations/Session-02-Computer-Science-Basics/README.md) (آماده مطالعه).
 
+**ادامه:** [جلسه ۳ — تفکر الگوریتمی و حل مسئله](01-Programming-Foundations/Session-03-Algorithmic-Thinking/README.md) (آماده مطالعه).
+
 برای اجرای نمونه آغازین و بررسی محلی مخزن، [راهنمای مطالعه](COURSE-GUIDE.md) و [راهنمای مشارکت](CONTRIBUTING.md) را ببینید.
 
 **مجوز:** هنوز تعیین نشده است؛ [وضعیت مجوز](LICENSE-STATUS.md) را پیش از انتشار عمومی بررسی کنید.
