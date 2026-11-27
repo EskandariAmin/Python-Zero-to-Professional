@@ -2,6 +2,22 @@
 
 [خانه](README.md)
 
+## 0.1.4 — 2026-11-27
+
+### Added
+
+- جلسه چهارم: راهنمای نصب Windows، Linux و macOS، ترمینال، venv، pip، uv، Jupyter، VS Code، دیباگ، Ruff و Git.
+- ۱۶ مثال، ۲۰ تمرین و پاسخ تشریحی، ۱۵ سؤال مصاحبه، Notebook و تنظیمات آموزشی VS Code.
+- پروژه Environment Doctor با ۱۶ تست خودکار.
+
+### Changed
+
+- پیوند جلسه چهارم در README، سیلابس و صفحه ماژول؛ استثنای محدود gitignore برای سه تنظیم آموزشی VS Code همین جلسه.
+
+### Verified
+
+- اجرا در Linux با Python 3.13.5، شامل venv تازه و Notebook؛ Python 3.14، نصب سایر سیستم‌عامل‌ها، Ruff و رابط VS Code در محیط محلی تأیید نشده‌اند.
+
 ## 0.1.3 — 2026-11-27
 
 ### Added

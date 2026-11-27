@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Session 04: debug invoice",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/examples/10_debug_target.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Session 04: environment doctor",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/mini-project/environment_doctor.py",
+      "args": [
+        "--require-venv"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

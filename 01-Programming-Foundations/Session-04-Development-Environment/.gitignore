@@ -1,0 +1,8 @@
+/.venv/
+/.venv-test/
+/ruff_demo.py
+__pycache__/
+.ipynb_checkpoints/
+.ruff_cache/
+.env
+requirements-snapshot.txt

@@ -113,6 +113,8 @@ Hello, Python!
 
 **ادامه:** [جلسه ۳ — تفکر الگوریتمی و حل مسئله](01-Programming-Foundations/Session-03-Algorithmic-Thinking/README.md) (آماده مطالعه).
 
+**ادامه:** [جلسه ۴ — نصب و آماده‌سازی حرفه‌ای محیط توسعه](01-Programming-Foundations/Session-04-Development-Environment/README.md) (آماده مطالعه).
+
 برای اجرای نمونه آغازین و بررسی محلی مخزن، [راهنمای مطالعه](COURSE-GUIDE.md) و [راهنمای مشارکت](CONTRIBUTING.md) را ببینید.
 
 **مجوز:** هنوز تعیین نشده است؛ [وضعیت مجوز](LICENSE-STATUS.md) را پیش از انتشار عمومی بررسی کنید.

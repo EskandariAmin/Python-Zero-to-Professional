@@ -21,3 +21,10 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Allow only the three teaching configuration files in session 04
+!/01-Programming-Foundations/Session-04-Development-Environment/.vscode/
+/01-Programming-Foundations/Session-04-Development-Environment/.vscode/*
+!/01-Programming-Foundations/Session-04-Development-Environment/.vscode/settings.json
+!/01-Programming-Foundations/Session-04-Development-Environment/.vscode/launch.json
+!/01-Programming-Foundations/Session-04-Development-Environment/.vscode/extensions.json
